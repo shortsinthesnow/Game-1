@@ -6,15 +6,18 @@ _One page. Blank is fine: each act fills in more. Anything the Player didn't say
 "a point and click adventure"
 
 ## What you do
-You click to collect things, and bring them to a character who combines them for you. (DM's words, from the Player's ideas. Still to be sharpened.)
+You click to collect things on a quest, and bring them back to the combiner, who combines them for you. (DM's words, from the Player's ideas. Still to be sharpened.)
 
 ## Half a minute of play
 The opening, so far:
-1. You try combining things. The default answer is "that doesn't work".
-2. You try a few more, in a "player gives up and tries everything sorta way".
-3. The game shifts. The character you play as has a line "sorta like": "alright i dont think im any good at shoving things together and hoping it makes art".
-4. The "game leads you to a character who can combine things together for you". (Called "the combiner" for now, DM's words.)
-5. _Open: what happens when you bring them something._
+1. The "game starts with you on a collection quest for the combiner". You are already out on it, and the player doesn't know who the combiner is.
+2. You collect things and try combining them. The default answer is "that doesn't work".
+3. You try a few more, in a "player gives up and tries everything sorta way".
+4. The character you play as has a line "sorta like": "alright i dont think im any good at shoving things together and hoping it makes art".
+5. You make your way back to the combiner, "a character who can combine things together for you", and the player finds out who they are.
+6. _Open: what happens when you hand things over._
+
+Filled in by the DM, to be checked: the failed combining happens during the quest, and the line is what turns you back. The character already knows the combiner, even though the player doesn't.
 
 ## How it should feel
 <Act 1.>
