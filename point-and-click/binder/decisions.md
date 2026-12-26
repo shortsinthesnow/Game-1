@@ -13,3 +13,4 @@ _Every choice the Player made, newest last. Written down as it happens. Never de
 | 2026-12-26 | 1. Spark | The character's line is what turns you around. |
 | 2026-12-26 | 1. Spark | The opening is told through three quests: "collect items"; then, when that's finished, "combine items to impress the combiner", which gets failed after a few tries and the line; then "head back to the combiner, a little bit disappointed now". This settles that the combining comes after the collecting. |
 | 2026-12-26 | 1. Spark | Build the three opening quests as a grey-box toy, ending as you reach the combiner. |
+| 2026-12-26 | 1. Spark | The game needs animation: "it will definitely need animation of some kind tho". What gets animated is still open. |

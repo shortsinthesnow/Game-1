@@ -28,7 +28,7 @@ No lines named yet. The Player can name one at any time.
 <What was really fun once it was playable. Act 2.>
 
 ## Look and sound
-<Act 3.>
+Needs "animation of some kind".
 
 ## What "done" means
 <Act 3, once we know what one finished piece costs.>

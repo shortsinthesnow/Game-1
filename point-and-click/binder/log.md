@@ -38,3 +38,7 @@ Where the work sits is the Sage's inference, not sourced. The Player then picked
 
 ### Debrief: Toy 01a, Three Quests
 > "plays well, concept works good"
+> "for a concept test it plays well. it will definitely need animation of some kind tho"
+
+**Playtester's notes, shared after the debrief:** walking past a thing doesn't pick it up; clicking elsewhere cancels a pickup; combining still works, and still fails, on the walk home; quest two names the combiner while the box says "???". Five things make 10 pairs, so five tries can cover at most half of them.
+**Still open:** no dial numbers given. The failing stretch wasn't described on its own.
