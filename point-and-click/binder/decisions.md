@@ -14,3 +14,10 @@ _Every choice the Player made, newest last. Written down as it happens. Never de
 | 2026-12-26 | 1. Spark | The opening is told through three quests: "collect items"; then, when that's finished, "combine items to impress the combiner", which gets failed after a few tries and the line; then "head back to the combiner, a little bit disappointed now". This settles that the combining comes after the collecting. |
 | 2026-12-26 | 1. Spark | Build the three opening quests as a grey-box toy, ending as you reach the combiner. |
 | 2026-12-26 | 1. Spark | The game needs animation: "it will definitely need animation of some kind tho". What gets animated is still open. |
+| 2026-12-26 | 1. Spark | Story ideas come first: "coming up with story ideas is where ill be able to extrapolate the way it plays overall". |
+| 2026-12-26 | 1. Spark | The game opens with you leaving home on a bright, sunny day. This replaces starting already out on the quest. |
+| 2026-12-26 | 1. Spark | 5 NPCs down the street each give you "a random quest of some kind", before you reach a junkyard to collect items. |
+| 2026-12-26 | 1. Spark | When combining fails, the colors go "washed out and sad instead of bright sunshine happy". |
+| 2026-12-26 | 1. Spark | The same 5 NPCs are at the far end of the junkyard. You tell them you won't finish, their quests are crossed out and failed, and they go sad too. |
+| 2026-12-26 | 1. Spark | The world brightens a little as you reach the combiner. Before the combiner says anything, a meteorite kills the player character. |
+| 2026-12-26 | 1. Spark | You then play as the combiner. They take the items and a notebook of the quests, the failed ones crossed out, say "jesus, what a loser", and head back the way the dead character came. This replaces the combiner combining things for you: you become the combiner. |
