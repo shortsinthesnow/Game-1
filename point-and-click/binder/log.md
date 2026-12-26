@@ -18,13 +18,6 @@ _Newest last._
 **Where things stand:** Act 1, Spark. Nothing playable yet. The boss is still standing.
 **Open threads:** What draws the Player to the sliver.
 
-### Research: what the Sage found, 2026-12-26
-_From search summaries and the Sage's memory only. No page could be opened, so check before quoting._
-- **What a click can do:** build a command (Monkey Island); move you and work machines (Myst); search one locked place (Crimson Room, Cube Escape); collect words to prove a theory (The Case of the Golden Idol); choose what is said (Kentucky Route Zero); play a tune that changes things (Loom); rearrange the pictures (Gorogoa); search an archive (Her Story); poke things to see them react (Windosill).
-- **Common complaints:** being stuck, trying everything on everything, hunting for tiny clickable spots, unfair logic.
-- **Reported sizes:** Cube Escape, about 2 months a game early on; There Is No Game, about 10 minutes long; Gorogoa, 5 to 7+ years.
-- **Not found:** any broad survey of what players like, or of how long these games take.
-
 ### Sage's report: what others do with a click
 _The Player sent the Sage out. Search results and memory only; no pages could be opened, so check before relying on details._
 - **Collect and combine** (The Secret of Monkey Island, 1990): work in many rooms, a walking character, replies to wrong tries
