@@ -24,3 +24,17 @@ _From search summaries and the Sage's memory only. No page could be opened, so c
 - **Common complaints:** being stuck, trying everything on everything, hunting for tiny clickable spots, unfair logic.
 - **Reported sizes:** Cube Escape, about 2 months a game early on; There Is No Game, about 10 minutes long; Gorogoa, 5 to 7+ years.
 - **Not found:** any broad survey of what players like, or of how long these games take.
+
+### Sage's report: what others do with a click
+_The Player sent the Sage out. Search results and memory only; no pages could be opened, so check before relying on details._
+- **Collect and combine** (The Secret of Monkey Island, 1990): work in many rooms, a walking character, replies to wrong tries
+- **Poke the scene** (Samorost, 2003): work in animation, little writing
+- **Search the room** (Crimson Room, 2004): work in close-ups and puzzle design, few places
+- **Spot it** (Hidden Folks, 2017): work in dense drawings and small reactions
+- **Work it out** (The Case of the Golden Idol, 2022): work in clue writing and testing, mostly still scenes
+- **Choose** (Kentucky Route Zero, 2013-2020): work in writing, multiplied by branches
+- **Click to grow** (Cookie Clicker, 2013): work in balancing numbers, little art
+- **Odd uses:** taking the menu apart (There Is No Game), rearranging pictures (Gorogoa), playing tunes (Loom), desk work (Papers, Please)
+- **Common complaints:** hunting for tiny spots, illogical puzzles, getting stuck, sudden death, trying everything on everything
+
+Where the work sits is the Sage's inference, not sourced. The Player has not picked any of these.
