@@ -9,6 +9,7 @@ _The game itself is the hero. It gains a level each time it clears an act._
 
 ## Feats
 _Things the Player has played and said are good._
+- The three-quest opening: collect, fail at combining, head back disappointed. "plays well, concept works good" (toy 01a)
 
 ## Scars
 _Known faults, and anything a gate was passed without._

@@ -34,4 +34,7 @@ Where the work sits is the Sage's inference, not sourced. The Player then picked
 
 ### Toy 01a: Three Quests
 **Its question:** Does trying, failing and heading back a little disappointed work as an opening, and how many failed tries feels right before the character gives up? (DM's words)
-**Playtester:** plays start to end, no faults found. Handed to the Player; debrief still to come.
+**Playtester:** plays start to end, no faults found. Handed to the Player; debrief below.
+
+### Debrief: Toy 01a, Three Quests
+> "plays well, concept works good"
