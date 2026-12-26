@@ -9,15 +9,14 @@ _One page. Blank is fine: each act fills in more. Anything the Player didn't say
 You click to collect things on a quest, and bring them back to the combiner, who combines them for you. (DM's words, from the Player's ideas. Still to be sharpened.)
 
 ## Half a minute of play
-The opening, so far:
-1. The "game starts with you on a collection quest for the combiner". You are already out on it, and the player doesn't know who the combiner is.
-2. You collect things and try combining them. The default answer is "that doesn't work".
-3. You try a few more, in a "player gives up and tries everything sorta way".
-4. The character you play as has a line "sorta like": "alright i dont think im any good at shoving things together and hoping it makes art".
-5. You make your way back to the combiner, "a character who can combine things together for you", and the player finds out who they are.
-6. _Open: what happens when you hand things over._
+The opening, so far, told through the quests:
+1. **"collect items"**. You are already out on this quest for the combiner, and the player doesn't know who the combiner is. You collect until it's finished.
+2. **"combine items to impress the combiner"**. You try "a few tries", in a "player gives up and tries everything sorta way". The default answer is "that doesn't work".
+3. The character you play as has a line "sorta like": "alright i dont think im any good at shoving things together and hoping it makes art". The quest gets failed, and the line turns you around.
+4. **"head back to the combiner, a little bit disappointed now"**. You make your way back, and the player finds out who the combiner is: "a character who can combine things together for you".
+5. _Open: what happens when you arrive._
 
-Filled in by the DM, to be checked: the failed combining happens during the quest, and the line is what turns you back. The character already knows the combiner, even though the player doesn't.
+_Also open: what the items are. The second quest names the combiner before the player meets them; whether that is wanted hasn't been asked._
 
 ## How it should feel
 <Act 1.>
