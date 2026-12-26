@@ -31,3 +31,7 @@ _The Player sent the Sage out. Search results and memory only; no pages could be
 - **Common complaints:** hunting for tiny spots, illogical puzzles, getting stuck, sudden death, trying everything on everything
 
 Where the work sits is the Sage's inference, not sourced. The Player then picked collect and combine.
+
+### Toy 01a: Three Quests
+**Its question:** Does trying, failing and heading back a little disappointed work as an opening, and how many failed tries feels right before the character gives up? (DM's words)
+**Playtester:** plays start to end, no faults found. Handed to the Player; debrief still to come.
