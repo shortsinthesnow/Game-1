@@ -9,7 +9,11 @@ _One page. Blank is fine: each act fills in more. Anything the Player didn't say
 You click to collect things and combine them. (DM's words, from the Player's "collect and combine sounds fun". Still to be sharpened.)
 
 ## Half a minute of play
-<Moment by moment. Act 1.>
+The opening, so far:
+1. You try combining things. The default answer is "that doesn't work".
+2. You try a few more, in a "player gives up and tries everything sorta way".
+3. The game shifts. The character you play as has a line "sorta like": "alright i dont think im any good at shoving things together and hoping it makes art".
+4. _Open: what the game shifts into._
 
 ## How it should feel
 <Act 1.>
