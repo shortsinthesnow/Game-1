@@ -5,3 +5,4 @@ _Every choice the Player made, newest last. Written down as it happens. Never de
 | Date | Act | Decision |
 |---|---|---|
 | 2026-12-26 | 1 | Send the Sage to see what other point and click games have done, before answering what draws them to the idea. |
+| 2026-12-26 | 1. Spark | The kind of play is collect and combine: "collect and combine sounds fun". |

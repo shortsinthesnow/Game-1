@@ -6,7 +6,7 @@ _One page. Blank is fine: each act fills in more. Anything the Player didn't say
 "a point and click adventure"
 
 ## What you do
-<One sentence. Act 1.>
+You click to collect things and combine them. (DM's words, from the Player's "collect and combine sounds fun". Still to be sharpened.)
 
 ## Half a minute of play
 <Moment by moment. Act 1.>

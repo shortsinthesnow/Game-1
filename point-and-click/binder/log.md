@@ -30,4 +30,4 @@ _The Player sent the Sage out. Search results and memory only; no pages could be
 - **Odd uses:** taking the menu apart (There Is No Game), rearranging pictures (Gorogoa), playing tunes (Loom), desk work (Papers, Please)
 - **Common complaints:** hunting for tiny spots, illogical puzzles, getting stuck, sudden death, trying everything on everything
 
-Where the work sits is the Sage's inference, not sourced. The Player has not picked any of these.
+Where the work sits is the Sage's inference, not sourced. The Player then picked collect and combine.
