@@ -28,3 +28,8 @@ _Every choice the Player made, newest last. Written down as it happens. Never de
 | 2026-12-27 | 1. Spark | No special pair: "all 5 are random junk items to bring back to the factory, not 2 special items". pc1 simply picks up 2 more, "and thats why pc1 is just trying random combos". This corrects the DM's reading that he chose two for an invention of his own. |
 | 2026-12-27 | 1. Spark | The five meetings on the far side of the junkyard: each npc has "some random excuse" for being there, asks for an update, and pc1 answers cruelly. He breaks npc4's pencil roughly. All five are saddened "one by one", then pc1 reaches the workplace. Full wording in setting.md. |
 | 2026-12-27 | 1. Spark | For the script, the order is fixed: "treat it as if there is no option for what order you do things in so its all sequential". Whether the game allows other orders is still open. |
+| 2026-12-27 | 1. Spark | script.md is now the Player's own draft 2. Where it differs from anything recorded earlier, the script wins. |
+| 2026-12-27 | 1. Spark | pc2 is pc1's boss. What sounds like a phone call at the start turns out to be a message on pc1's phone, which pc2 hears after the meteorite: "tf is this??" |
+| 2026-12-27 | 1. Spark | Four npcs instead of five. The pencil quest is gone, and the child with the fountain is now npc4. |
+| 2026-12-27 | 1. Spark | pc1 gives up after 3 failed tries, each with its own line, and the colors fade over the first two. This replaces the "that doesn't work" default and the "hoping it makes art" line. |
+| 2026-12-27 | 1. Spark | The world no longer brightens when pc1 sees pc2. The colors turn more normal when you become pc2. |
