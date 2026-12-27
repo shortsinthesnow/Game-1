@@ -42,7 +42,7 @@ Everyone in the intro says his real name, so the player knows it before pc2 does
 _Open: how pc2 finds out the name._
 
 ## The riskiest part
-Is going back over pc1's day as pc2 fun, when the player has already lived it once? (DM's words, not yet approved.)
+"how can we make sure going through the same set of people a 3rd time is unique and interesting for the player"
 
 ## How it should feel
 It starts bright and sunny, fades and goes sad as pc1 fails, and settles into "a more normal color scheme" when you become pc2.
