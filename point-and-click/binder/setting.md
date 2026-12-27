@@ -10,7 +10,9 @@ _One page. Blank is fine: each act fills in more. Anything the Player didn't say
 
 "pc1 is an intro, maybe a tutorial of sorts, but pc2 is the real game."
 
-_Open: how pc2 works it out, click by click, and where combining things fits in._
+As pc2, you go back over pc1's day, collect info from the people who knew him, and use it to finish the quests he failed. Each one shows you more of who he was. (DM's words, not yet approved.)
+
+_Open: whether pc2's combining is how the quests get done._
 
 ## Half a minute of play
 The full opening is in script.md, in the Player's words. In short (DM's words):
@@ -20,7 +22,7 @@ The full opening is in script.md, in the Player's words. In short (DM's words):
 4. A meteorite kills him at work. You become pc2, with the 5 items, the journal and pc1's phone. The phone plays the "call" from the start. "tf is this??"
 5. pc2 heads back out, the way pc1 came.
 
-_Open: what the message really is (left open on purpose, as a hook); what the 5 items are; what pc2 does with the failed quests._
+_Open: what the message really is (left open on purpose, as a hook); what the 5 items are._
 
 ## Who pc2 is, and how they change
 > pc2 will start knowing nothing of pc1, playing as a boss that remains distant from the lives of their employees. they start out feeling like this justifies their choice to not know any of them as more than numbers but as they learn more they realize they missed out on a lot of real human connection in life through these employees
@@ -31,7 +33,12 @@ Everyone in the intro says his real name, so the player knows it before pc2 does
 
 > the first solid chunk of pc2 will be them catching up to the player's knowledge gained in the first intro part before the boss becomes a little more knowledgeable and then starts to learn with the player
 
-_Open: how pc2 finds out the name, and what the player does while pc2 catches up._
+> catching up will also serve to recontextualize things in pc2's pov, and set up the player to collect info to actually do those quests they set out for and then "failed" in intro
+
+_Open: how pc2 finds out the name._
+
+## The riskiest part
+Is going back over pc1's day as pc2 fun, when the player has already lived it once? (DM's words, not yet approved.)
 
 ## How it should feel
 It starts bright and sunny, fades and goes sad as pc1 fails, and settles into "a more normal color scheme" when you become pc2.

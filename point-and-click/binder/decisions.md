@@ -41,3 +41,4 @@ _Every choice the Player made, newest last. Written down as it happens. Never de
 | 2026-12-27 | 1. Spark | None of the npcs are employees, and other employees aren't shown: "we can ignore the idea of showing other employees at this current moment". |
 | 2026-12-27 | 1. Spark | The first thing pc2 learns is pc1's real name. The boss just called him "junk collector". The name itself is "yet to be determined". |
 | 2026-12-27 | 1. Spark | Everyone says pc1's real name in the intro, so the player knows it first. "the first solid chunk of pc2 will be them catching up to the player's knowledge gained in the first intro part before the boss becomes a little more knowledgeable and then starts to learn with the player" |
+| 2026-12-27 | 1. Spark | What the catching up is for: it will "recontextualize things in pc2's pov, and set up the player to collect info to actually do those quests they set out for and then "failed" in intro". So pc2 finishes the four quests. |
