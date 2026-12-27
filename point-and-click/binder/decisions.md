@@ -45,3 +45,4 @@ _Every choice the Player made, newest last. Written down as it happens. Never de
 | 2026-12-27 | 1. Spark | pc2 leaves the failed quests alone at first: "they dont get touched on right away. instead, pc2 wanders around trying to figure out who "threw that meteorite" as if its a baseball". This corrects the DM's pitch, which had pc2 going straight to the quests. |
 | 2026-12-27 | 1. Spark | The pitch is agreed as "the pitch for "section 1" of the game, as i intend to evolve the motive as the game goes on". Later sections will have their own motives. |
 | 2026-12-27 | 1. Spark | The riskiest part, in the Player's words: "how can we make sure going through the same set of people a 3rd time is unique and interesting for the player". It becomes the boss of Act 2. This replaces the DM's version. |
+| 2026-12-27 | 1. Spark | Gate passed: go on to Act 2. Nothing unmet, so no scars. |

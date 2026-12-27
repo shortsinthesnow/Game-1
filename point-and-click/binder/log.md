@@ -72,3 +72,8 @@ The far side of the junkyard, exactly as the Player told it:
 _The full sequence of dialogue is in script.md._
 
 _Open: what the 5 items and the gadget are; whether pc1 and pc2 already know each other (quest three says "head back"); what pc2 does with the failed quests._
+
+## Gate: Act 1 to Act 2, 2026-12-27
+**What happened:** The story went from "a point and click adventure" to a full intro script (draft 2) and an agreed pitch for section 1. The Player named the riskiest part and chose to go on.
+**Where things stand:** Act 2, Proving Grounds. Toy 01a is played, but its lines and five tries predate the script. Nothing of pc2's is playable yet. The new boss is standing.
+**Open threads:** What the first pc2 toy tests; the truth behind the phone message (open on purpose); pc1's name; the 5 items.

@@ -2,10 +2,10 @@
 
 _The game itself is the hero. It gains a level each time it clears an act._
 
-- **Level:** 1
-- **Act:** 1. Spark
+- **Level:** 2
+- **Act:** 2. Proving Grounds
 - **Class:** Point and click adventure, collect and combine
-- **The boss:** What do you click on, as pc2, to work out why pc1 was so weird, and why would you want to find the next piece? (DM's words)
+- **The boss:** "how can we make sure going through the same set of people a 3rd time is unique and interesting for the player"
 
 ## Feats
 _Things the Player has played and said are good._
@@ -17,3 +17,4 @@ _Known faults, and anything a gate was passed without._
 ## Campaign so far
 | Level | Act cleared | Date | What the Player said |
 |---|---|---|---|
+| 1 | 1. Spark | 2026-12-27 | "start the game as pc1, then when they suddenly die you work out why pc1 is so fucking weird as pc2" |
