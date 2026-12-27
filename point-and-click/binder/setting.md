@@ -10,9 +10,11 @@ _One page. Blank is fine: each act fills in more. Anything the Player didn't say
 
 "pc1 is an intro, maybe a tutorial of sorts, but pc2 is the real game."
 
+**This page is the pitch for section 1.** "i intend to evolve the motive as the game goes on", so later sections will have their own.
+
 > pc2 doesnt finish those standing quests right away, they dont get touched on right away. instead, pc2 wanders around trying to figure out who "threw that meteorite" as if its a baseball
 
-As pc2, you go looking for whoever threw the meteorite. Along the way you catch up on who pc1 was, and collect info that later lets you do the quests he failed. (DM's words, not yet approved.)
+As pc2, you go looking for whoever threw the meteorite. Along the way you catch up on who pc1 was, and collect info that later lets you do the quests he failed. (DM's words, agreed as section 1.)
 
 _Open: whether pc2's combining is how the quests get done._
 
