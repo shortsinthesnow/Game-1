@@ -5,7 +5,7 @@ _The game itself is the hero. It gains a level each time it clears an act._
 - **Level:** 1
 - **Act:** 1. Spark
 - **Class:** Point and click adventure, collect and combine
-- **The boss:** Once you are the combiner, with a dead character's items and a notebook of failed quests, what do you do, and why would you do it again? (DM's words)
+- **The boss:** What do you click on, as pc2, to work out why pc1 was so weird, and why would you want to find the next piece? (DM's words)
 
 ## Feats
 _Things the Player has played and said are good._

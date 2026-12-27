@@ -6,7 +6,9 @@ _One page. Blank is fine: each act fills in more. Anything the Player didn't say
 "a point and click adventure"
 
 ## What you do
-You fail at everything as one character, then play as the combiner, who has the first character's items and a notebook of failed quests to "do something about". (DM's words, from the Player's story. What you do as the combiner is still open.)
+"start the game as pc1, then when they suddenly die you work out why pc1 is so fucking weird as pc2"
+
+_Open: how pc2 works it out, click by click, and where combining things fits in._
 
 ## Half a minute of play
 The full opening is in script.md, in the Player's words. In short (DM's words):

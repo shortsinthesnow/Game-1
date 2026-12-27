@@ -35,3 +35,4 @@ _Every choice the Player made, newest last. Written down as it happens. Never de
 | 2026-12-27 | 1. Spark | The world no longer brightens when pc1 sees pc2. The colors turn more normal when you become pc2. |
 | 2026-12-27 | 1. Spark | Script details: "the soup you seek" is a joke, and npc3 quoting the missing book from memory is on purpose. Both stay. |
 | 2026-12-27 | 1. Spark | The truth behind the phone message is left open on purpose for now: "unsure on the truth rn, it just seems like a good hook to me". |
+| 2026-12-27 | 1. Spark | The game in one sentence: "start the game as pc1, then when they suddenly die you work out why pc1 is so fucking weird as pc2". |
