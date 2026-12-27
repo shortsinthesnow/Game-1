@@ -8,6 +8,8 @@ _One page. Blank is fine: each act fills in more. Anything the Player didn't say
 ## What you do
 "start the game as pc1, then when they suddenly die you work out why pc1 is so fucking weird as pc2"
 
+"pc1 is an intro, maybe a tutorial of sorts, but pc2 is the real game."
+
 _Open: how pc2 works it out, click by click, and where combining things fits in._
 
 ## Half a minute of play
@@ -19,6 +21,11 @@ The full opening is in script.md, in the Player's words. In short (DM's words):
 5. pc2 heads back out, the way pc1 came.
 
 _Open: what the message really is (left open on purpose, as a hook); what the 5 items are; what pc2 does with the failed quests._
+
+## Who pc2 is, and how they change
+> pc2 will start knowing nothing of pc1, playing as a boss that remains distant from the lives of their employees. they start out feeling like this justifies their choice to not know any of them as more than numbers but as they learn more they realize they missed out on a lot of real human connection in life through these employees
+
+_Open: who the other employees are, and whether the npcs are among them._
 
 ## How it should feel
 It starts bright and sunny, fades and goes sad as pc1 fails, and settles into "a more normal color scheme" when you become pc2.

@@ -36,3 +36,5 @@ _Every choice the Player made, newest last. Written down as it happens. Never de
 | 2026-12-27 | 1. Spark | Script details: "the soup you seek" is a joke, and npc3 quoting the missing book from memory is on purpose. Both stay. |
 | 2026-12-27 | 1. Spark | The truth behind the phone message is left open on purpose for now: "unsure on the truth rn, it just seems like a good hook to me". |
 | 2026-12-27 | 1. Spark | The game in one sentence: "start the game as pc1, then when they suddenly die you work out why pc1 is so fucking weird as pc2". |
+| 2026-12-27 | 1. Spark | Not two halves: "pc1 is an intro, maybe a tutorial of sorts, but pc2 is the real game". |
+| 2026-12-27 | 1. Spark | pc2 starts out knowing nothing of pc1, "a boss that remains distant from the lives of their employees", and changes as they learn more. Full wording in setting.md. |
