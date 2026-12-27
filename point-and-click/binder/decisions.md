@@ -24,3 +24,4 @@ _Every choice the Player made, newest last. Written down as it happens. Never de
 | 2026-12-27 | 1. Spark | Working names: "pc1" is the first character, "pc2" is the combiner, and the five are npc1 to npc5. |
 | 2026-12-27 | 1. Spark | pc1 is leaving home in the morning to head into work. His boss calls and has him collect 3 items from the junkyard for pc2 to combine into a new gadget. pc1 writes it in his journal. This replaces "random items", and the toy's five things. |
 | 2026-12-27 | 1. Spark | The five quests: npc1 a good rock to admire; npc2 a joke after their morning coffee; npc3 their missing book; npc4 breaking a pencil as cleanly in half as possible; npc5 the fountain of eternal youth. Full wording in setting.md. |
+| 2026-12-27 | 1. Spark | You still collect 5 items: "pc1 collects 5 hoping to have 3 to bring back for the job and 1 as a combo of 2 more they found on their own". |
