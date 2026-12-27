@@ -33,3 +33,4 @@ _Every choice the Player made, newest last. Written down as it happens. Never de
 | 2026-12-27 | 1. Spark | Four npcs instead of five. The pencil quest is gone, and the child with the fountain is now npc4. |
 | 2026-12-27 | 1. Spark | pc1 gives up after 3 failed tries, each with its own line, and the colors fade over the first two. This replaces the "that doesn't work" default and the "hoping it makes art" line. |
 | 2026-12-27 | 1. Spark | The world no longer brightens when pc1 sees pc2. The colors turn more normal when you become pc2. |
+| 2026-12-27 | 1. Spark | Script details: "the soup you seek" is a joke, and npc3 quoting the missing book from memory is on purpose. Both stay. |

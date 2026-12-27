@@ -1,6 +1,6 @@
 # Script, draft 2
 
-_The Player's own draft, word for word, spelling included. It replaces draft 1, which is in the repository's history._
+_The Player's own draft, word for word, with two typos fixed at their request. It replaces draft 1, which is in the repository's history._
 
 ## 1. Home, morning · bright and sunny
 
@@ -16,7 +16,7 @@ pc1: "Oh pc2, you're too kind but of course i'll get it done! anything for my be
 
 ## 2. The street · still sunny
 
-npc1 (standing near some random rocks): "pc1, can yo do me a favor? i'm looking for a rock to round out my collection, something a little different than the ones ive got. something that really screams 'this is a damn good rock' when you look at it."
+npc1 (standing near some random rocks): "pc1, can you do me a favor? i'm looking for a rock to round out my collection, something a little different than the ones ive got. something that really screams 'this is a damn good rock' when you look at it."
 
 pc1: "A damn good rock? I think i'm up for the challenge!"
 
@@ -82,7 +82,7 @@ pc1 (cuts off npc2 and grabs the book) : "npc2, you are the only joke here. I ho
 
 (npc2 goes sad) 📓 Quest failed.
 
-npc3: "Hello! probs wonderin why my search led me over this way, huh? Well so the book say lots 'go to the last place you remember seeing the missing item' and the last place just so happens to be directly in front of me! so i thought it'd be clever to keep walking forward, into the space directly in front of me! Still haven't found it tho, have you any luck?"
+npc3: "Hello! probs wonderin why my search led me over this way, huh? Well so the book say a lot 'go to the last place you remember seeing the missing item' and the last place just so happens to be directly in front of me! so i thought it'd be clever to keep walking forward, into the space directly in front of me! Still haven't found it tho, have you any luck?"
 
 pc1: "I hope the only thing you never lose is the feeling of loss as everything you love vanishes around you."
 
