@@ -16,7 +16,7 @@ The full opening is in script.md, in the Player's words. In short (DM's words):
 4. A meteorite kills him at work. You become pc2, with the 5 items, the journal and pc1's phone. The phone plays the "call" from the start. "tf is this??"
 5. pc2 heads back out, the way pc1 came.
 
-_Open: what the message really is; what the 5 items are; what pc2 does with the failed quests._
+_Open: what the message really is (left open on purpose, as a hook); what the 5 items are; what pc2 does with the failed quests._
 
 ## How it should feel
 It starts bright and sunny, fades and goes sad as pc1 fails, and settles into "a more normal color scheme" when you become pc2.
