@@ -10,7 +10,9 @@ _One page. Blank is fine: each act fills in more. Anything the Player didn't say
 
 "pc1 is an intro, maybe a tutorial of sorts, but pc2 is the real game."
 
-As pc2, you go back over pc1's day, collect info from the people who knew him, and use it to finish the quests he failed. Each one shows you more of who he was. (DM's words, not yet approved.)
+> pc2 doesnt finish those standing quests right away, they dont get touched on right away. instead, pc2 wanders around trying to figure out who "threw that meteorite" as if its a baseball
+
+As pc2, you go looking for whoever threw the meteorite. Along the way you catch up on who pc1 was, and collect info that later lets you do the quests he failed. (DM's words, not yet approved.)
 
 _Open: whether pc2's combining is how the quests get done._
 
@@ -20,7 +22,7 @@ The full opening is in script.md, in the Player's words. In short (DM's words):
 2. At the scrap yard he takes 2 extra items, tries 3 times to make something to impress pc2, and fails. The color drains out.
 3. On the far side he is cruel to all four npcs, and every quest fails.
 4. A meteorite kills him at work. You become pc2, with the 5 items, the journal and pc1's phone. The phone plays the "call" from the start. "tf is this??"
-5. pc2 heads back out, the way pc1 came.
+5. pc2 heads back out, the way pc1 came, to find out who threw the meteorite.
 
 _Open: what the message really is (left open on purpose, as a hook); what the 5 items are._
 
