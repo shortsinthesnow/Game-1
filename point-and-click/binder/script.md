@@ -82,7 +82,7 @@ pc1 (cuts off npc2 and grabs the book) : "npc2, you are the only joke here. I ho
 
 (npc2 goes sad) 📓 Quest failed.
 
-npc3: "Hello! probs wonderin why my search led me over this way, huh? Well so the book say a lot 'go to the last place you remember seeing the missing item' and the last place just so happens to be directly in front of me! so i thought it'd be clever to keep walking forward, into the space directly in front of me! Still haven't found it tho, have you any luck?"
+npc3: "Hello! probs wonderin why my search led me over this way, huh? Well so the book says a lot 'go to the last place you remember seeing the missing item' and the last place just so happens to be directly in front of me! so i thought it'd be clever to keep walking forward, into the space directly in front of me! Still haven't found it tho, have you any luck?"
 
 pc1: "I hope the only thing you never lose is the feeling of loss as everything you love vanishes around you."
 
