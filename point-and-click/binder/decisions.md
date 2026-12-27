@@ -21,3 +21,6 @@ _Every choice the Player made, newest last. Written down as it happens. Never de
 | 2026-12-26 | 1. Spark | The same 5 NPCs are at the far end of the junkyard. You tell them you won't finish, their quests are crossed out and failed, and they go sad too. |
 | 2026-12-26 | 1. Spark | The world brightens a little as you reach the combiner. Before the combiner says anything, a meteorite kills the player character. |
 | 2026-12-26 | 1. Spark | You then play as the combiner. They take the items and a notebook of the quests, the failed ones crossed out, say "jesus, what a loser", and head back the way the dead character came. This replaces the combiner combining things for you: you become the combiner. |
+| 2026-12-27 | 1. Spark | Working names: "pc1" is the first character, "pc2" is the combiner, and the five are npc1 to npc5. |
+| 2026-12-27 | 1. Spark | pc1 is leaving home in the morning to head into work. His boss calls and has him collect 3 items from the junkyard for pc2 to combine into a new gadget. pc1 writes it in his journal. This replaces "random items", and the toy's five things. |
+| 2026-12-27 | 1. Spark | The five quests: npc1 a good rock to admire; npc2 a joke after their morning coffee; npc3 their missing book; npc4 breaking a pencil as cleanly in half as possible; npc5 the fountain of eternal youth. Full wording in setting.md. |

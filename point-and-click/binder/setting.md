@@ -18,7 +18,11 @@ The junkyard stretch, as played in toy 01a:
 - After a few tries, the character has a line "sorta like": "alright i dont think im any good at shoving things together and hoping it makes art". The quest fails.
 - "head back to the combiner, a little bit disappointed now".
 
-_Open: what the 5 quests are; what the items are; whether the combiner sent you, now that the game starts at home; what the combiner does next._
+Why pc1 goes, and the five quests, exactly as the Player told it (pc1 is the first character, pc2 is the combiner):
+
+> pc1 is leaving home in the morning to head into work. he gets a call from his boss to collect 3 items from the junkyard for pc2 to combine into a new gadget. pc1 writes this down in his journal and walks down the street. each npc (npc1, etc) has a different quest. npc1 wants you to help them find a good rock to admire, as their current collection is starting to feel stale. npc2 wants you to tell them a joke after they've had their morning coffee, they are currently holding it but not yet finishing it. npc3 wants you to find them their missing book, titled "how to not lose things: for idiot dummies". npc4 wants you to help them break a pencil as cleanly in half as possible, they show the pencil and say we will probably need to find some really good glasses to see where exactly half is located. npc5 wants help searching for the fountain of eternal youth, they are a child and do not wish to grow up into an adult.
+
+_Open: what the 3 items and the gadget are; whether pc1 and pc2 already know each other (quest three says "head back"); what pc2 does with the failed quests._
 
 ## How it should feel
 It starts "bright sunshine happy" and optimistic, goes "washed out and sad" when you fail, and gets "a little bit brighter" when you see the combiner. Then a meteorite, and "jesus, what a loser".
