@@ -26,7 +26,9 @@ The five items:
 
 > you still collect 5 items. pc1 collects 5 hoping to have 3 to bring back for the job and 1 as a combo of 2 more they found on their own
 
-Filled in by the DM, to be checked: the player can try any two of the five together, as in toy 01a, not only pc1's own two.
+> all 5 are random junk items to bring back to the factory, not 2 special items. the idea to pick up 2 more items is exactly as it sounds, and thats why pc1 is just trying random combos.
+
+So any two of the five can be tried together, as in toy 01a. pc1 and pc2's work is at a factory.
 
 _Open: what the 5 items and the gadget are; whether pc1 and pc2 already know each other (quest three says "head back"); what pc2 does with the failed quests._
 
