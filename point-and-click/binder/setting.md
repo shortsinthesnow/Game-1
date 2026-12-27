@@ -27,7 +27,11 @@ _Open: what the message really is (left open on purpose, as a hook); what the 5 
 
 The first thing pc2 learns is pc1's real name (not chosen yet). As his boss, pc2 just called him "junk collector". The npcs aren't employees, and other employees aren't shown for now.
 
-_Open: how pc2 finds out the name; who says it aloud in the intro, where the script has "pc1"._
+Everyone in the intro says his real name, so the player knows it before pc2 does. In the script, "pc1" stands in for it.
+
+> the first solid chunk of pc2 will be them catching up to the player's knowledge gained in the first intro part before the boss becomes a little more knowledgeable and then starts to learn with the player
+
+_Open: how pc2 finds out the name, and what the player does while pc2 catches up._
 
 ## How it should feel
 It starts bright and sunny, fades and goes sad as pc1 fails, and settles into "a more normal color scheme" when you become pc2.
