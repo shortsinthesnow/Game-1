@@ -25,7 +25,9 @@ _Open: what the message really is (left open on purpose, as a hook); what the 5 
 ## Who pc2 is, and how they change
 > pc2 will start knowing nothing of pc1, playing as a boss that remains distant from the lives of their employees. they start out feeling like this justifies their choice to not know any of them as more than numbers but as they learn more they realize they missed out on a lot of real human connection in life through these employees
 
-_Open: who the other employees are, and whether the npcs are among them._
+The first thing pc2 learns is pc1's real name (not chosen yet). As his boss, pc2 just called him "junk collector". The npcs aren't employees, and other employees aren't shown for now.
+
+_Open: how pc2 finds out the name; who says it aloud in the intro, where the script has "pc1"._
 
 ## How it should feel
 It starts bright and sunny, fades and goes sad as pc1 fails, and settles into "a more normal color scheme" when you become pc2.
