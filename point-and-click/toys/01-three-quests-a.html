@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three Quests</title>
+<!--
+  A TOY. Throwaway code, grey boxes, one question.
+  Question this toy answers: Does trying, failing and heading back a little disappointed
+  work as an opening, and how many failed tries feels right before the character gives up?
+-->
+<style>
+html, body { margin: 0; height: 100%; background: #222; color: #eee; font-family: system-ui, sans-serif; }
+body { overflow: hidden; }
+canvas { position: fixed; background: #333; } /* placed by layout() so the dials never cover it */
+</style>
+</head>
+<body>
+<canvas id="screen" width="960" height="540"></canvas>
+<script>
+// Dials: live controls for the numbers that decide how the game feels.
+//   const D = Dials({ gravity: { value: 900, min: 0, max: 3000, step: 10, label: 'Gravity', note: 'how hard the world pulls down' } });
+//   ...then read D.gravity every frame.
+// The Player opens the panel with the Dials button or the ` key, and copies the numbers back to the DM.
+// Before release: Dials({ ... }, { locked: true }) removes the panel and keeps the numbers.
+function Dials(spec, { locked = false } = {}) {
+  const names = Object.keys(spec);
+  const defaults = Object.fromEntries(names.map((n) => [n, spec[n].value]));
+  const now = { ...defaults };
+  if (locked) return now;
+
+  const key = 'dials:' + document.title;
+  const remember = () => { try { localStorage.setItem(key, JSON.stringify({ defaults, now })); } catch {} };
+  try {
+    // Old settings only come back if the starting numbers haven't changed since.
+    const old = JSON.parse(localStorage.getItem(key));
+    if (old && JSON.stringify(old.defaults) === JSON.stringify(defaults)) Object.assign(now, old.now);
+  } catch {}
+
+  const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+  const text = () => `Dials for ${document.title}\n` + names.map((n) => `${n} = ${now[n]}${now[n] === defaults[n] ? '' : `  (was ${defaults[n]})`}`).join('\n');
+  const out = el('textarea', { readOnly: true, rows: Math.min(names.length + 1, 8) });
+  const inputs = {};
+  const set = (n, v) => {
+    if (!Number.isFinite(v)) return;
+    v = Math.min(spec[n].max, Math.max(spec[n].min, v)); // typed numbers stay in range
+    now[n] = v;
+    for (const i of inputs[n]) i.value = v;
+    out.value = text();
+    remember();
+  };
+  const rows = names.map((n) => {
+    const s = spec[n];
+    const range = el('input', { type: 'range', min: s.min, max: s.max, step: s.step ?? 'any', value: now[n] });
+    const num = el('input', { type: 'number', step: s.step ?? 'any', value: now[n] });
+    range.setAttribute('aria-label', s.label || n);
+    num.setAttribute('aria-label', (s.label || n) + ' (exact)');
+    inputs[n] = [range, num];
+    range.oninput = () => set(n, +range.value);
+    range.onchange = () => range.blur(); // hand the arrow keys back to the game
+    num.onchange = () => { set(n, num.value === '' ? defaults[n] : +num.value); num.blur(); };
+    return el('div', { className: 'dial' }, el('b', { textContent: s.label || n }), num, range, el('small', { textContent: s.note || '' }));
+  });
+  const copy = el('button', { textContent: 'Copy my numbers' });
+  copy.onclick = async () => {
+    try { await navigator.clipboard.writeText(text()); }
+    catch { out.select(); document.execCommand('copy'); }
+    copy.textContent = 'Copied. Paste it to the DM.';
+    setTimeout(() => { copy.textContent = 'Copy my numbers'; }, 2000);
+    copy.blur();
+  };
+  const reset = el('button', { textContent: 'Reset' });
+  reset.onclick = () => { names.forEach((n) => set(n, defaults[n])); reset.blur(); };
+  const panel = el('div', { className: 'dials-panel', hidden: true }, ...rows, el('div', {}, copy, ' ', reset), out);
+  const open = el('button', { className: 'dials-open', textContent: 'Dials' });
+  const toggle = () => { panel.hidden = !panel.hidden; open.blur(); };
+  open.onclick = toggle;
+  const style = el('style', { textContent: `
+    .dials-open,.dials-panel{position:fixed;right:8px;z-index:9999;font:13px/1.35 system-ui,sans-serif}
+    .dials-open{top:8px}
+    .dials-panel{top:42px;width:min(270px,calc(100vw - 40px));max-height:calc(100vh - 70px);overflow:auto;padding:10px;border-radius:8px;background:#16181df2;color:#eee}
+    .dials-panel .dial{display:grid;grid-template-columns:1fr 76px;gap:2px 8px;margin-bottom:10px}
+    .dials-panel .dial input[type=range],.dials-panel .dial small{grid-column:1/-1;width:100%;margin:0}
+    .dials-panel small{color:#aab}
+    .dials-panel textarea{box-sizing:border-box;width:100%;margin-top:8px;background:#0b0c0f;color:#cfc;border:1px solid #444;font:12px monospace}` });
+  document.head.append(style);
+  document.body.append(open, panel);
+  out.value = text();
+  // Typing in the panel must not steer the game, and clicking it must not fire anything.
+  // Key releases still get through; otherwise a key held while clicking a dial would stay stuck on.
+  for (const t of ['keydown', 'keypress', 'pointerdown', 'mousedown', 'touchstart']) for (const e of [panel, open]) e.addEventListener(t, (ev) => ev.stopPropagation());
+  addEventListener('keydown', (e) => { if (e.key === '`') toggle(); });
+  return now;
+}
+
+</script>
+<script>
+const D = Dials({
+  tries:     { value: 5, min: 1, max: 15, step: 1, label: 'Failed tries before giving up', note: 'more = the character keeps going longer. Counts from your next try.' },
+  things:    { value: 5, min: 2, max: 10, step: 1, label: 'Things to collect', note: 'how many are lying around. Changing this restarts the toy by itself.' },
+  speed:     { value: 260, min: 60, max: 700, step: 10, label: 'Walking speed', note: 'how fast you walk before giving up' },
+  sadSpeed:  { value: 150, min: 40, max: 700, step: 10, label: 'Walking speed when disappointed', note: 'how fast you walk after giving up. Lower = a heavier walk home.' },
+  lineTime:  { value: 4.5, min: 1, max: 12, step: 0.1, label: "How long the character's line stays", note: 'seconds. You stand still while it is up.' },
+  pause:     { value: 1.8, min: 0, max: 6, step: 0.1, label: 'Pause when a quest ends', note: 'seconds "finished" or "failed" shows before the next quest appears' },
+  answer:    { value: 1.5, min: 0.3, max: 5, step: 0.1, label: 'How long "that doesn\'t work" stays', note: 'seconds. Also the wait between the last try and the line.' },
+  distance:  { value: 1200, min: 300, max: 5000, step: 50, label: 'Distance home', note: 'how far the walk back is. Bigger = longer walk.' },
+});
+
+const QUESTS = ['collect items', 'combine items to impress the combiner', 'head back to the combiner, a little bit disappointed now'];
+const NOPE = "that doesn't work";
+const LINE = 'alright i dont think im any good at shoving things together and hoping it makes art';
+
+// The scene is W x H units, scaled to the window. The place you collect in is x 0..W;
+// the combiner stands off to the left of it, at x = -distance.
+const W = 960, H = 540, GROUND = 400, SLOT_Y = 458;
+const canvas = document.getElementById('screen'), ctx = canvas.getContext('2d');
+const panel = document.querySelector('.dials-panel');
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+let scale = 1, mouse = null, G;
+
+// stage, in order: collect, collected, combine, lastTry, line, failed, home, end
+function restart() {
+  const n = Math.round(D.things);
+  G = {
+    stage: 'collect', t: 0, quest: 1, status: 'active', count: n,
+    things: Array.from({ length: n }, (_, i) => ({ name: 'Thing ' + String.fromCharCode(65 + i), x: 170 + i * 720 / (n - 1), held: false })),
+    pocket: [], selected: null, tries: 0, pair: '', answerLeft: 0, answerAge: 0,
+    x: 60, facing: 1, target: null, goal: null, cam: 0,
+  };
+}
+const go = (stage) => { G.stage = stage; G.t = 0; };
+const homeX = () => -D.distance;
+const disappointed = () => ['line', 'failed', 'home', 'end'].includes(G.stage);
+const pocketWorks = () => !['lastTry', 'line', 'failed', 'end'].includes(G.stage);
+
+// Everything clickable right now, in scene units. Drawing, clicking and TABLE_STATE all use this.
+function clickables() {
+  const list = [];
+  if (G.stage === 'end') return G.t > 1 ? [{ kind: 'play again', name: 'play again', x: 0, y: 0, w: W, h: H }] : list;
+  if (pocketWorks()) G.pocket.forEach((th, i) => list.push({ kind: 'pocket', name: th.name, th, ...slot(i) }));
+  if (G.stage === 'line') return list;
+  for (const th of G.things) if (!th.held) list.push({ kind: 'thing', name: th.name, th, x: th.x - G.cam - 32, y: GROUND - 50, w: 64, h: 50 });
+  if (G.stage === 'home') {
+    const x = homeX() - G.cam - 45;
+    if (x + 90 > 0) list.push({ kind: 'combiner', name: '???', x, y: GROUND - 130, w: 90, h: 130 });
+    if (G.x - G.cam > 80 && x < 0) list.push({ kind: 'arrow', name: 'left arrow', x: 16, y: 250, w: 54, h: 44 });
+  }
+  return list;
+}
+const slot = (i) => ({ x: 44 + i * 88, y: SLOT_Y, w: 80, h: 60 });
+const hit = (p) => clickables().find((c) => p.x >= c.x && p.x <= c.x + c.w && p.y >= c.y && p.y <= c.y + c.h);
+
+function click(p) {
+  if (G.stage === 'line') return;
+  const c = hit(p);
+  if (G.stage === 'end') { if (c) restart(); return; }
+  if (c && c.kind === 'pocket') return choose(c.th);
+  if (p.y > SLOT_Y - 26) return; // the pocket strip is not ground
+  G.goal = c && c.kind === 'thing' ? c.th : null;
+  G.target = c && c.kind === 'combiner' ? homeX() : G.goal ? G.goal.x : p.x + G.cam;
+}
+
+function choose(th) {
+  if (G.selected === th) { G.selected = null; return; }
+  if (!G.selected) { G.selected = th; G.answerLeft = 0; return; }
+  G.pair = G.selected.name + ' + ' + th.name;
+  G.selected = null;
+  G.answerLeft = D.answer; G.answerAge = 0;
+  if (G.stage === 'combine' && ++G.tries >= D.tries) go('lastTry'); // only quest 2 counts; repeats count
+}
+
+function update(dt) {
+  G.t += dt; G.answerAge += dt;
+  G.answerLeft = Math.max(0, G.answerLeft - dt);
+
+  if (G.stage === 'collected' && G.t >= D.pause) { go('combine'); G.quest = 2; G.status = 'active'; }
+  else if (G.stage === 'lastTry' && G.t >= D.answer) { go('line'); G.answerLeft = 0; G.target = G.goal = null; G.facing = -1; }
+  else if (G.stage === 'line' && G.t >= D.lineTime) { go('failed'); G.status = 'failed'; }
+  else if (G.stage === 'failed' && G.t >= D.pause) { go('home'); G.quest = 3; G.status = 'active'; }
+
+  if (G.target !== null && G.stage !== 'end') {
+    const to = clamp(G.target, G.stage === 'home' ? homeX() : 30, W - 30);
+    const gap = to - G.x, step = (disappointed() ? D.sadSpeed : D.speed) * dt;
+    if (Math.abs(gap) > 1) G.facing = Math.sign(gap);
+    G.x += clamp(gap, -step, step);
+    if (G.goal && Math.abs(G.goal.x - G.x) < 40) {
+      G.goal.held = true; G.pocket.push(G.goal); G.goal = G.target = null;
+      if (G.pocket.length === G.things.length) { go('collected'); G.status = 'finished'; }
+    } else if (Math.abs(to - G.x) < 0.5) G.target = null;
+  }
+  if (G.stage === 'home' && G.x <= homeX() + 90) { go('end'); G.status = 'finished'; G.target = null; G.facing = -1; G.selected = null; G.answerLeft = 0; }
+
+  // Camera stays still until the walk home, then follows, showing more of what's ahead.
+  const cam = G.stage === 'home' || G.stage === 'end' ? clamp(G.x - 600, homeX() - 220, 0) : 0;
+  G.cam += (cam - G.cam) * (1 - Math.exp(-5 * dt));
+}
+
+// ---- drawing: all of it is placeholder grey boxes ----
+function box(x, y, w, h, fill, edge) { ctx.fillStyle = fill; ctx.fillRect(x, y, w, h); if (edge) { ctx.strokeStyle = edge; ctx.lineWidth = 3; ctx.strokeRect(x, y, w, h); } }
+function say(text, x, y, size = 18, color = '#eee', align = 'center') { ctx.font = `${size}px system-ui, sans-serif`; ctx.fillStyle = color; ctx.textAlign = align; ctx.textBaseline = 'middle'; ctx.fillText(text, x, y); return ctx.measureText(text).width; }
+
+function draw() {
+  ctx.setTransform(canvas.width / W, 0, 0, canvas.height / H, 0, 0);
+  box(0, 0, W, H, '#3a3a3a');
+  // Plain blocks behind, so you can see you're moving on the way home.
+  const far = G.cam * 0.6;
+  for (let i = Math.floor(far / 260) - 1; i * 260 < far + W; i++) { const h = 90 + ((i * 53) % 90 + 90) % 90; box(i * 260 - far + 40, GROUND - h, 130, h, '#434343'); }
+  box(0, GROUND, W, H - GROUND, '#555');
+  for (let i = Math.floor(G.cam / 120); i * 120 < G.cam + W; i++) box(i * 120 - G.cam, GROUND + 8, 40, 5, '#666');
+
+  const over = mouse && hit(mouse), list = clickables();
+  canvas.style.cursor = over ? 'pointer' : 'default';
+  for (const c of list) {
+    if (c.kind === 'thing') { box(c.x, c.y, c.w, c.h, '#999', over && over.th === c.th ? '#fff' : '#777'); say(c.name, c.x + c.w / 2, c.y + c.h / 2, 15, '#111'); }
+    if (c.kind === 'arrow') { ctx.fillStyle = '#ddd'; ctx.beginPath(); ctx.moveTo(c.x, c.y + 22); ctx.lineTo(c.x + 26, c.y); ctx.lineTo(c.x + 26, c.y + 14); ctx.lineTo(c.x + 54, c.y + 14); ctx.lineTo(c.x + 54, c.y + 30); ctx.lineTo(c.x + 26, c.y + 30); ctx.lineTo(c.x + 26, c.y + 44); ctx.fill(); }
+  }
+  if (G.stage === 'home' || G.stage === 'end') {
+    const x = homeX() - G.cam;
+    box(x - 45, GROUND - 130, 90, 130, '#888', over && over.kind === 'combiner' ? '#fff' : '#aaa');
+    if (G.stage === 'end') say('the combiner', x, GROUND - 152, 22); else say('???', x, GROUND - 65, 26, '#111');
+  }
+  // The character: a box, with a small box on the side they face.
+  const px = G.x - G.cam;
+  if (G.target !== null) box(clamp(G.target, G.stage === 'home' ? homeX() : 30, W - 30) - G.cam - 8, GROUND + 20, 16, 4, '#bbb');
+  box(px - 19, GROUND - 90, 38, 90, '#ccc', '#eee');
+  box(px + G.facing * 17 - 7, GROUND - 76, 14, 14, '#eee');
+
+  if (G.stage === 'line') {
+    ctx.font = '22px system-ui, sans-serif';
+    const lines = ['']; // wrap to about 400 wide
+    for (const w of LINE.split(' ')) { const next = (lines.at(-1) + ' ' + w).trim(); if (ctx.measureText(next).width > 400) lines.push(w); else lines[lines.length - 1] = next; }
+    const h = lines.length * 30 + 24, bx = clamp(px, 235, W - 235), by = GROUND - 120 - h;
+    box(bx - 220, by, 440, h, '#eee'); box(px - 6, by + h, 12, 16, '#eee');
+    lines.forEach((l, i) => say(l, bx, by + 27 + i * 30, 22, '#111'));
+  }
+
+  // Quest, always visible.
+  const mark = G.status === 'active' ? (G.quest === 1 ? `${G.pocket.length}/${G.things.length}` : '') : G.status;
+  box(16, 16, 780, 50, '#1c1c1c', G.status === 'failed' ? '#d66' : G.status === 'finished' ? '#8c8' : '#777');
+  const qw = say(QUESTS[G.quest - 1], 32, 42, 22, G.status === 'active' ? '#fff' : '#999', 'left');
+  if (G.status !== 'active') box(32, 42, qw, 2, '#999');
+  say(mark, 32 + qw + 18, 42, 22, G.status === 'failed' ? '#f88' : G.status === 'finished' ? '#aea' : '#ccc', 'left');
+
+  // Pocket strip. Dimmed while it can't be used.
+  box(0, SLOT_Y - 14, W, H - SLOT_Y + 14, '#262626');
+  ctx.globalAlpha = pocketWorks() ? 1 : 0.4;
+  for (let i = 0; i < G.things.length; i++) {
+    const s = slot(i), th = G.pocket[i];
+    box(s.x, s.y, s.w, s.h, th ? (th === G.selected ? '#ddd' : '#999') : '#303030', th && (th === G.selected || (over && over.th === th)) ? '#fff' : '#555');
+    if (th) say(th.name, s.x + s.w / 2, s.y + s.h / 2, 17, '#111');
+  }
+  ctx.globalAlpha = 1;
+  // The answer blinks off for a moment on each try, so the same answer twice still reads as two.
+  if (G.selected) say(G.selected.name + ' + ...', W / 2, 105, 20, '#ccc');
+  else if (G.answerLeft > 0 && G.answerAge > 0.08) { box(W / 2 - 160, 82, 320, 74, '#1c1c1c'); say(G.pair, W / 2, 102, 17, '#bbb'); say(NOPE, W / 2, 132, 24); }
+
+  if (G.stage === 'end') { say('end of toy', W / 2 + 80, 170, 34); if (G.t > 1) say('click to play again', W / 2 + 80, 212, 20, '#ccc'); }
+}
+
+// Fit the window, leaving room on the right for the Dials button or the open panel.
+function layout() {
+  const room = innerWidth - (panel.hidden ? 72 : 312), dpr = devicePixelRatio || 1;
+  scale = Math.max(0.2, Math.min(room / W, innerHeight / H));
+  const w = Math.floor(W * scale), h = Math.floor(H * scale), bw = Math.round(w * dpr), bh = Math.round(h * dpr);
+  if (canvas.width !== bw || canvas.height !== bh) { canvas.width = bw; canvas.height = bh; }
+  Object.assign(canvas.style, { width: w + 'px', height: h + 'px', left: Math.max(0, (room - w) / 2) + 'px', top: (innerHeight - h) / 2 + 'px' });
+}
+const toScene = (e) => { const r = canvas.getBoundingClientRect(); return { x: (e.clientX - r.left) / r.width * W, y: (e.clientY - r.top) / r.height * H }; };
+canvas.addEventListener('pointerdown', (e) => { if (e.button === 0) { mouse = toScene(e); click(mouse); } });
+canvas.addEventListener('pointermove', (e) => { mouse = toScene(e); });
+canvas.addEventListener('pointerleave', () => { mouse = null; });
+
+let last = performance.now();
+function frame(now) {
+  const dt = Math.min(0.1, Math.max(0, (now - last) / 1000)); last = now;
+  if (Math.round(D.things) !== G.count) restart();
+  layout(); update(dt); draw();
+  requestAnimationFrame(frame);
+}
+restart();
+requestAnimationFrame(frame);
+
+// The Playtester reads this to see what is really going on. Keep it up to date.
+// clickable x/y are page pixels: click exactly there. To walk, click ground at page height groundY.
+window.TABLE_STATE = () => {
+  const r = canvas.getBoundingClientRect(), page = (x, y) => ({ x: Math.round(r.left + x * scale), y: Math.round(r.top + y * scale) });
+  return {
+    stage: G.stage, quest: G.quest, questText: QUESTS[G.quest - 1], questStatus: G.status,
+    held: G.pocket.map((t) => t.name), toCollect: G.things.length, selected: G.selected && G.selected.name,
+    failedTries: G.tries, triesBeforeGivingUp: D.tries,
+    character: { x: Math.round(G.x), walking: G.target !== null, facing: G.facing < 0 ? 'left' : 'right', page: page(G.x - G.cam, GROUND - 45) },
+    distanceToCombiner: Math.round(G.x - homeX()),
+    showing: { answer: G.answerLeft > 0 && !G.selected ? NOPE : null, line: G.stage === 'line' ? LINE : null, end: G.stage === 'end' ? 'the combiner / end of toy' : null },
+    ended: G.stage === 'end', groundY: page(0, GROUND + 20).y,
+    clickable: clickables().map((c) => ({ kind: c.kind, name: c.name, ...page(c.x + c.w / 2, c.y + c.h / 2) })),
+  };
+};
+</script>
+</body>
+</html>
