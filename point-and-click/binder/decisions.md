@@ -46,3 +46,4 @@ _Every choice the Player made, newest last. Written down as it happens. Never de
 | 2026-12-27 | 1. Spark | The pitch is agreed as "the pitch for "section 1" of the game, as i intend to evolve the motive as the game goes on". Later sections will have their own motives. |
 | 2026-12-27 | 1. Spark | The riskiest part, in the Player's words: "how can we make sure going through the same set of people a 3rd time is unique and interesting for the player". It becomes the boss of Act 2. This replaces the DM's version. |
 | 2026-12-27 | 1. Spark | Gate passed: go on to Act 2. Nothing unmet, so no scars. |
+| 2026-12-28 | 2. Proving Grounds | How the third trip starts: "first itll be asking about the rock guy in the notebook since that's the first lead, this brings you through each character but the final one in line is the one you actually need". |

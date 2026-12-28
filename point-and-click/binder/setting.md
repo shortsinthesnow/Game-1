@@ -39,7 +39,13 @@ Everyone in the intro says his real name, so the player knows it before pc2 does
 
 > catching up will also serve to recontextualize things in pc2's pov, and set up the player to collect info to actually do those quests they set out for and then "failed" in intro
 
-_Open: how pc2 finds out the name._
+The third trip starts with a lead from the journal:
+
+> first itll be asking about the rock guy in the notebook since that's the first lead, this brings you through each character but the final one in line is the one you actually need
+
+Coming from the factory, the order is npc4, npc3, npc2, then npc1, the rock guy. (Worked out by the DM from the script.)
+
+_Open: how pc2 finds out the name; what the first three do when asked about the rock guy; whether the player can walk straight past them._
 
 ## The riskiest part
 "how can we make sure going through the same set of people a 3rd time is unique and interesting for the player"
